@@ -1,0 +1,8 @@
+{
+  "name": "SEO Analyzer & Content Generator",
+  "description": "A modern, premium SEO Analyzer & Content Generator web application using Gemini AI. Features user limits, 4-hour cooldowns, and an Admin dashboard for blog creation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "collections": [
+    {
+      "name": "users",
+      "documents": [
+        {
+          "id": "{uid}",
+          "fields": [
+            { "name": "generationsCount", "type": "number", "description": "Number of generations in current period", "required": true },
+            { "name": "lastGenerationTimestamp", "type": "timestamp", "description": "Timestamp of the last generation", "required": true },
+            { "name": "isPremium", "type": "boolean", "description": "Whether the user bypasses limits", "required": true },
+            { "name": "email", "type": "string", "description": "User email address", "required": false },
+            { "name": "createdAt", "type": "timestamp", "description": "Account creation timestamp", "required": false }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generations_log",
+      "documents": [
+        {
+          "id": "{logId}",
+          "fields": [
+            { "name": "uid", "type": "string", "description": "User ID", "required": false },
+            { "name": "email", "type": "string", "description": "User email (optional)", "required": false },
+            { "name": "query", "type": "string", "description": "The search term used", "required": true },
+            { "name": "timestamp", "type": "timestamp", "description": "When the generation happened", "required": true }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "blogs",
+      "documents": [
+        {
+          "id": "{blogId}",
+          "fields": [
+            { "name": "title", "type": "string", "description": "Blog title", "required": true },
+            { "name": "slug", "type": "string", "description": "URL slug", "required": true },
+            { "name": "keywords", "type": "string", "description": "Blog keywords", "required": true },
+            { "name": "content", "type": "string", "description": "Markdown content", "required": true },
+            { "name": "createdAt", "type": "timestamp", "description": "When it was published", "required": true }
+          ]
+        }
+      ]
+    }
+  ]
+}
